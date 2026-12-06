@@ -732,6 +732,10 @@ The same anti-slop tools listed above, with explicit install commands. Mix and m
   ```sh
   /plugin marketplace add Owl-Listener/designer-skills
   ```
+- [**klingai-tech/skills**](https://github.com/klingai-tech/skills) <img src="https://img.shields.io/github/stars/klingai-tech/skills?style=flat-square&logo=github&label=" height="16" alt="GitHub stars"> — official Kling AI skills (MIT) for multi-shot video storyboarding, reference-locked hero visuals (`4K`), and motion-controlled UI/product reels
+  ```sh
+  npx skills add klingai-tech/skills
+  ```
 - [**Snyk — Top 8 Claude Skills for UI/UX Engineers**](https://snyk.io/articles/top-claude-skills-ui-ux-engineers/) — third-party roundup; explains the frontend-design skill (277k+ installs), `ui-ux-pro-max`, and the Vercel companion skills with install commands
 - [**Snyk — Top 8 Claude Skills for Entrepreneurs / Founders**](https://snyk.io/articles/top-8-claude-skills-entrepreneurs-startup-founders-solopreneurs/) — companion roundup; design-adjacent skills framed for solo builders, captures the community shift from "will this replace me" to "how do I ship faster"
 
@@ -744,6 +748,7 @@ MCP servers, plugins, and IDE adapters that pair with Claude Design or extend it
 - [**Connect Claude Code to tools via MCP**](https://code.claude.com/docs/en/mcp) — official setup docs, scopes, transport modes
 - [**Figma MCP server**](https://www.figma.com/blog/introducing-figmas-dev-mode-mcp-server/) — bridges design-to-code; complements Claude Design's missing Figma export at launch
 - [**Adobe AEM MCP**](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/mcp-support/chat-applications/setup-claude) — Claude + AEM setup walkthrough, content authoring from chat
+- [**Kling AI MCP server**](https://github.com/klingai-tech/claude-plugin) — official remote OAuth 2.1 Streamable HTTP MCP (`https://kling.ai/mcp/plugin`) for generating 4K imagery, multi-shot video, and motion-controlled product reels in Claude Code
 
 ### Curated MCP roundups
 
