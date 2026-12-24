@@ -516,6 +516,7 @@ The DESIGN.md ecosystem is bigger than this repo. We catalog only what others do
 - [**philquist/awesome-claude-design-examples**](https://github.com/philquist/awesome-claude-design-examples) <img src="https://img.shields.io/github/stars/philquist/awesome-claude-design-examples?style=flat-square&logo=github&label=" height="16"> — community mirror/fork of the VoltAgent collection, useful as a discovery surface
 - [**getdesign.md**](https://getdesign.md/) — browseable web UI for 60+ DESIGN.md files (Cursor, Vercel, Warp, Claude, Mistral, xAI, Tesla, Renault, Revolut, Wise, Linear, PostHog)
 - [**google-labs-code/design.md**](https://github.com/google-labs-code/design.md) <img src="https://img.shields.io/github/stars/google-labs-code/design.md?style=flat-square&logo=github&label=" height="16"> — official DESIGN.md spec from Google Labs Code, Apache 2.0; see [`docs/spec.md`](https://github.com/google-labs-code/design.md/blob/main/docs/spec.md)
+- [**DX Studio Styles**](https://dxstudio.dev/styles/) — 752 web design styles with copy-ready DESIGN.md files (535 light / 217 dark), searchable by category, real homepage captures for 24 popular sites; free, no login, KO/EN/JA/ZH UI
 
 **Topic hubs**
 
